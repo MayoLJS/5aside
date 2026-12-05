@@ -165,7 +165,10 @@ Hush - DEF - 2
 Comm Tony - ATT - 3
 Joboy - ATT - 1
 Capt adeoye - ATT - 1
- Moh Afolabi - ATT - 1
+Moh Afolabi - ATT - 1
+Mr promiz New - DEF - 4
+Bossman - DEF - 4
+Ore - DEF - 3
 Barka b - DEF - 1
 Josh - DEF - 2
 Mohammed - ATT - 3
